@@ -1,0 +1,105 @@
+{
+  "login": "MdElattar",
+  "name": "Mohamed Elattar",
+  "role": "Full-Stack Software Engineer",
+  "tagline": "Building Scalable Web Apps",
+  "location": "Egypt",
+  "status": "Focusing",
+  "timeZone": "Africa/Cairo",
+  "maxProjects": 6,
+  "hide": ["MdElattar", "MohamedElattarr", "Conceptual-E-Commerce-Platform"],
+  "highlights": [
+    {
+      "mark": "code",
+      "label": "Full Stack Engineer",
+      "value": "Freelance"
+    },
+    {
+      "mark": "layers",
+      "label": "Clean Architecture",
+      "value": "Obsessed"
+    },
+    {
+      "mark": "react",
+      "label": "UI/UX",
+      "value": "Perfectionist"
+    },
+    {
+      "mark": "award",
+      "label": "Digital Egypt Cubs",
+      "value": "Scholar"
+    },
+    {
+      "mark": "globe",
+      "label": "English",
+      "value": "C1"
+    }
+  ],
+  "projects": {
+    "AHMED-ELATTAR-GENERAL-CONTRACTING": {
+      "title": "Ahmed Alattar Contracting",
+      "description": "Company platform in Arabic and English, with a client portal, an admin dashboard and passkey sign-in.",
+      "stack": ["nextdotjs", "typescript", "mongodb", "tailwindcss", "threedotjs", "webauthn"]
+    },
+    "elattar-portfolio": {
+      "title": "Developer Portfolio",
+      "description": "My portfolio site, with a private dashboard that manages projects, bookings and reviews.",
+      "stack": ["nextdotjs", "react", "typescript", "firebase", "tailwindcss", "cloudinary"]
+    },
+    "Khyooot": {
+      "title": "Khyooot",
+      "description": "Online store with a shopping site, a separate admin app and an Express API behind both.",
+      "stack": ["react", "nodedotjs", "express", "mongodb", "tailwindcss", "cloudinary"]
+    },
+    "Conceptual-E-Commerce-Platform": {
+      "title": "Conceptual E-Commerce",
+      "description": "Full store with Stripe payments, live updates, coupons, returns and two-factor sign-in.",
+      "stack": ["react", "redux", "express", "mongodb", "stripe", "socketdotio"]
+    }
+  },
+  "stack": {
+    "frontend": {
+      "html5": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "css": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "javascript": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "typescript": "https://www.typescriptlang.org",
+      "react": "https://react.dev",
+      "nextdotjs": "https://nextjs.org",
+      "vite": "https://vite.dev",
+      "tailwindcss": "https://tailwindcss.com",
+      "redux": "https://redux-toolkit.js.org",
+      "framer": "https://motion.dev",
+      "bootstrap": "https://getbootstrap.com"
+    },
+    "backend": {
+      "nodedotjs": "https://nodejs.org",
+      "express": "https://expressjs.com",
+      "python": "https://www.python.org",
+      "mongodb": "https://www.mongodb.com",
+      "mongoose": "https://mongoosejs.com",
+      "firebase": "https://firebase.google.com",
+      "socketdotio": "https://socket.io",
+      "stripe": "https://stripe.com",
+      "webauthn": "https://webauthn.io",
+      "cloudinary": "https://cloudinary.com",
+      "googlecloud": "https://cloud.google.com",
+      "vercel": "https://vercel.com",
+      "netlify": "https://www.netlify.com",
+      "cloudflare": "https://www.cloudflare.com",
+      "hostinger": "https://www.hostinger.com",
+      "linux": "https://www.kernel.org",
+      "pm2": "https://pm2.keymetrics.io"
+    },
+    "tools": {
+      "visualstudiocode": "https://code.visualstudio.com",
+      "git": "https://git-scm.com",
+      "github": "https://github.com",
+      "claude": "https://claude.com/claude-code",
+      "cursor": "https://cursor.com",
+      "n8n": "https://n8n.io",
+      "openrouter": "https://openrouter.ai",
+      "v0": "https://v0.app",
+      "notion": "https://www.notion.com"
+    }
+  }
+}

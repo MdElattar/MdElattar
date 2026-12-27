@@ -1,0 +1,55 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Draw the cards from live GitHub data
+        run: node scripts/profile/generate.mjs "$RUNNER_TEMP/cards"
+
+      - name: Publish the images
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cd "$RUNNER_TEMP/cards"
+          git init -q -b output
+          git add .
+          git commit -q -m "Update profile cards"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+
+      - name: Update the project list when it changed
+        run: |
+          if ! git diff --quiet -- README.md; then
+            git add README.md
+            git commit -q -m "Update project list"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+
+      # GitHub pauses scheduled workflows in quiet repositories. Enabling it again resets that clock.
+      - name: Keep the schedule on
+        continue-on-error: true
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/profile.yml/enable"
