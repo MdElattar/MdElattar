@@ -1,197 +1,177 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1e2e,100:3b82f6&height=220&section=header&text=MOHAMED%20ELATTAR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20|%20Building%20Scalable%20Web%20Apps&descSize=16&descAlignY=62&stroke=7aa2f7&strokeWidth=1&animation=twinkling" alt="Header Banner" width="100%" />
-</p>
-
-<!-- Live High-Contrast Badges Counter -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Fire.gif" width="30">
-  <img src="https://komarev.com/ghpvc/?username=MdElattar&label=PROFILE%20VIEWS&base=378&color=1e293b&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/MdElattar?style=for-the-badge&label=FOLLOWERS&color=1e293b&logo=github&logoColor=38bdf8" alt="Live Followers" />
-  <img src="https://img.shields.io/badge/STARS-33-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8&color=1e293b" alt="Live Stars" />
-  <img src="https://img.shields.io/badge/STATUS-FOCUSING-0f172a?style=for-the-badge&logo=codeforces&logoColor=38bdf8&color=1e293b" alt="Status" />
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Water.gif" width="30">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/header-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/header-dark.svg" width="824" alt="Mohamed Elattar. Full-Stack Software Engineer. Building Scalable Web Apps."></picture>
 </p>
 
 <p align="center">
-  I bridge the gap between elegant user interfaces and robust server-side architectures. As a young and passionate developer, I don't just write code; I engineer solutions. I craft clean, responsive UIs, optimize database queries, and chase bugs until they regret existing.
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/flame-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/flame-dark.svg" width="34" alt=""></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-followers-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-followers-dark.svg" alt="Followers"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-stars-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-stars-dark.svg" alt="Stars"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-contributions-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-contributions-dark.svg" alt="Contributions in the past year"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-status-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-status-dark.svg" alt="Status: focusing"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/drop-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/drop-dark.svg" width="34" alt=""></picture>
 </p>
 
-<div align="center">
-  <a href="mailto:elattar@mohamedaelattar.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohamed-e-19134a3aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://mohamedaelattar.com">
-    <img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=Web&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
+<p align="center">
+  I bridge the gap between elegant interfaces and solid server-side systems. I build web platforms end to end: the interface, the API behind it, the database, and the server it all runs on. I care about fast pages, clean code, and chasing bugs until they regret existing.
+</p>
 
-<br/>
-<br/>
-
-<h2 align="center">
-  <span style="color: #38bdf8;">🚀 ABOUT ME & MY ARSENAL</span>
-</h2>
-
-- 🧠 **The Mindset:** Age is just a number; clean architecture is forever. I build things that scale and perform.
-- 🎯 **Current Focus:** Mastering backend performance with Node.js/Express while delivering pixel-perfect React frontends.
-- ⚡ **Development Style:** DRY code, component-driven architecture, and an obsession with UI/UX details.
-- 🤝 **Collaboration:** Always eager to team up on challenging full-stack projects that solve real-world problems.
+<p align="center">
+  <a href="mailto:elattar@mohamedaelattar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-email-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-email-dark.svg" alt="Email"></picture></a>
+  <a href="https://www.linkedin.com/in/mohamed-e-19134a3aa/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-linkedin-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-linkedin-dark.svg" alt="LinkedIn"></picture></a>
+  <a href="https://www.mohamedaelattar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-portfolio-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-portfolio-dark.svg" alt="Portfolio"></picture></a>
+</p>
 
 <br/>
 
-<h2 align="center">
-  <span style="color: #38bdf8;">TECH STACK & ECOSYSTEM</span>
-</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-rocket-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-rocket-dark.svg" width="24" alt=""></picture> ABOUT ME &amp; MY ARSENAL</h2>
 
-**🌐 Frontend Architecture**
-<br>
+- <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-brain-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-brain-dark.svg" width="18" alt=""></picture> **The Mindset:** Clean architecture outlives trends. I build things that scale and stay easy to change.
+- <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-target-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-target-dark.svg" width="18" alt=""></picture> **Current Focus:** Secure Node.js and Express backends, with Next.js and React frontends that feel effortless.
+- <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-zap-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-zap-dark.svg" width="18" alt=""></picture> **Development Style:** Typed, component-driven code, with real attention to motion, accessibility and small UI details.
+- <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-handshake-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-handshake-dark.svg" width="18" alt=""></picture> **Collaboration:** Open to freelance work and full-stack projects that solve real problems, in Arabic or English.
+
+<br/>
+
+<h2 align="center">TECH STACK &amp; ECOSYSTEM</h2>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-globe-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-globe-dark.svg" width="20" alt=""></picture> **Frontend Architecture**
+
 <p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="40" width="40" alt="HTML5" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="40" width="40" alt="CSS3" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="40" width="40" alt="JavaScript" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" height="40" width="40" alt="React" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://vite.dev"><img src="https://skillicons.dev/icons?i=vite" height="40" width="40" alt="Vite" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind" height="40" width="40" alt="Tailwind CSS" style="border-radius: 50%; object-fit: cover;"/></a>
+<!-- stack-frontend:start -->
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-html5-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-html5-dark.svg" width="54" alt="HTML5"></picture></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-css-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-css-dark.svg" width="54" alt="CSS3"></picture></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-javascript-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-javascript-dark.svg" width="54" alt="JavaScript"></picture></a>
+<a href="https://www.typescriptlang.org"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-typescript-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-typescript-dark.svg" width="54" alt="TypeScript"></picture></a>
+<a href="https://react.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-react-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-react-dark.svg" width="54" alt="React"></picture></a>
+<a href="https://nextjs.org"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-nextdotjs-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-nextdotjs-dark.svg" width="54" alt="Next.js"></picture></a>
+<a href="https://vite.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-vite-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-vite-dark.svg" width="54" alt="Vite"></picture></a>
+<a href="https://tailwindcss.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-tailwindcss-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-tailwindcss-dark.svg" width="54" alt="Tailwind"></picture></a>
+<a href="https://redux-toolkit.js.org"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-redux-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-redux-dark.svg" width="54" alt="Redux"></picture></a>
+<a href="https://motion.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-framer-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-framer-dark.svg" width="54" alt="Motion"></picture></a>
+<a href="https://getbootstrap.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-bootstrap-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-bootstrap-dark.svg" width="54" alt="Bootstrap"></picture></a>
+<!-- stack-frontend:end -->
 </p>
 
-**⚙️ Backend & Cloud Infrastructure**
-<br>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-server-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-server-dark.svg" width="20" alt=""></picture> **Backend &amp; Cloud Infrastructure**
+
 <p align="left">
-  <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" height="40" width="40" alt="Node.js" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" height="40" width="40" alt="Express" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" height="40" width="40" alt="MongoDB" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://firebase.google.com"><img src="https://skillicons.dev/icons?i=firebase" height="40" width="40" alt="Firebase" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://cloudinary.com"><img src="https://unavatar.io/github/cloudinary" height="40" width="40" alt="Cloudinary" style="border-radius: 50%; object-fit: cover;"/></a>
+<!-- stack-backend:start -->
+<a href="https://nodejs.org"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-nodedotjs-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-nodedotjs-dark.svg" width="54" alt="Node.js"></picture></a>
+<a href="https://expressjs.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-express-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-express-dark.svg" width="54" alt="Express"></picture></a>
+<a href="https://www.python.org"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-python-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-python-dark.svg" width="54" alt="Python"></picture></a>
+<a href="https://www.mongodb.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-mongodb-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-mongodb-dark.svg" width="54" alt="MongoDB"></picture></a>
+<a href="https://mongoosejs.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-mongoose-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-mongoose-dark.svg" width="54" alt="Mongoose"></picture></a>
+<a href="https://firebase.google.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-firebase-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-firebase-dark.svg" width="54" alt="Firebase"></picture></a>
+<a href="https://socket.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-socketdotio-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-socketdotio-dark.svg" width="54" alt="Socket.io"></picture></a>
+<a href="https://stripe.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-stripe-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-stripe-dark.svg" width="54" alt="Stripe"></picture></a>
+<a href="https://webauthn.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-webauthn-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-webauthn-dark.svg" width="54" alt="Passkeys"></picture></a>
+<a href="https://cloudinary.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-cloudinary-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-cloudinary-dark.svg" width="54" alt="Cloudinary"></picture></a>
+<a href="https://cloud.google.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-googlecloud-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-googlecloud-dark.svg" width="54" alt="Google Cloud"></picture></a>
+<a href="https://vercel.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-vercel-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-vercel-dark.svg" width="54" alt="Vercel"></picture></a>
+<a href="https://www.netlify.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-netlify-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-netlify-dark.svg" width="54" alt="Netlify"></picture></a>
+<a href="https://www.cloudflare.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-cloudflare-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-cloudflare-dark.svg" width="54" alt="Cloudflare"></picture></a>
+<a href="https://www.hostinger.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-hostinger-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-hostinger-dark.svg" width="54" alt="Hostinger"></picture></a>
+<a href="https://www.kernel.org"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-linux-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-linux-dark.svg" width="54" alt="Linux VPS"></picture></a>
+<a href="https://pm2.keymetrics.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-pm2-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-pm2-dark.svg" width="54" alt="PM2"></picture></a>
+<!-- stack-backend:end -->
 </p>
 
-**🛠️ Engineering Tools & Workflow**
-<br>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-wrench-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/mark-wrench-dark.svg" width="20" alt=""></picture> **Engineering Tools &amp; Workflow**
+
 <p align="left">
-  <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" height="40" width="40" alt="VS Code" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" height="40" width="40" alt="Git" style="border-radius: 50%; object-fit: cover;"/></a>
-  <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" height="40" width="40" alt="GitHub" style="border-radius: 50%; object-fit: cover;"/></a>
+<!-- stack-tools:start -->
+<a href="https://code.visualstudio.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-visualstudiocode-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-visualstudiocode-dark.svg" width="54" alt="VS Code"></picture></a>
+<a href="https://git-scm.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-git-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-git-dark.svg" width="54" alt="Git"></picture></a>
+<a href="https://github.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-github-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-github-dark.svg" width="54" alt="GitHub"></picture></a>
+<a href="https://claude.com/claude-code"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-claude-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-claude-dark.svg" width="54" alt="Claude Code"></picture></a>
+<a href="https://cursor.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-cursor-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-cursor-dark.svg" width="54" alt="Cursor"></picture></a>
+<a href="https://n8n.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-n8n-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-n8n-dark.svg" width="54" alt="n8n"></picture></a>
+<a href="https://openrouter.ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-openrouter-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-openrouter-dark.svg" width="54" alt="OpenRouter"></picture></a>
+<a href="https://v0.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-v0-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-v0-dark.svg" width="54" alt="v0"></picture></a>
+<a href="https://www.notion.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-notion-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/tile-notion-dark.svg" width="54" alt="Notion"></picture></a>
+<!-- stack-tools:end -->
 </p>
 
 <br/>
 
-<h2 align="center">
-  <span style="color: #38bdf8;">WHAT I'VE BUILT (FEATURED PROJECTS)</span>
-</h2>
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Conceptual-E-Commerce-Platform](https://github.com/MdElattar/Conceptual-E-Commerce-Platform)** | Advanced active product filtering, winter collection toggle & admin dashboard. | JavaScript, Node.js, MongoDB |
-| **[elattar-portfolio](https://github.com/MdElattar/elattar-portfolio)** | High-performance developer portfolio with clean UI/UX and dark theme. | TypeScript, React, Vite |
-| **[Khyooot](https://github.com/MdElattar/Khyooot)** | Modern full-stack web application with responsive UI and clean architecture. | JavaScript, Tailwind CSS |
+<h2 align="center">WHAT I'VE BUILT (FEATURED PROJECTS)</h2>
 
 <p align="center">
-  <a href="https://github.com/MdElattar?tab=repositories">
-    <img src="https://img.shields.io/badge/📁_VIEW_ALL_REPOSITORIES-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories" />
-  </a>
+<!-- projects:start -->
+<a href="https://github.com/MdElattar/Khyooot"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-khyooot-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-khyooot-dark.svg" width="410" alt="Khyooot"></picture></a>
+<a href="https://github.com/MdElattar/elattar-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-elattar-portfolio-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-elattar-portfolio-dark.svg" width="410" alt="Developer Portfolio"></picture></a>
+<a href="https://github.com/MdElattar/AHMED-ELATTAR-GENERAL-CONTRACTING"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-ahmed-elattar-general-contracting-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-ahmed-elattar-general-contracting-dark.svg" width="410" alt="Ahmed Alattar Contracting"></picture></a>
+<!-- projects:end -->
+</p>
+
+<p align="center">
+  <a href="https://github.com/MdElattar?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-repositories-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-repositories-dark.svg" alt="View all repositories"></picture></a>
 </p>
 
 <br/>
 
-<h2 align="center">
-  <span style="color: #38bdf8;">GITHUB ANALYTICS & ECOSYSTEM METRICS</span>
-</h2>
-
-<!-- 🌟 ANALYTICS SECTION -->
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MdElattar&theme=transparent&bg_color=0f172a&title_color=38bdf8&text_color=ffffff&icon_color=38bdf8&hide_border=true" alt="GitHub Stats" width="49.5%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MdElattar&theme=transparent&bg_color=0f172a&title_color=38bdf8&text_color=ffffff&icon_color=38bdf8&utcOffset=2&hide_border=true" alt="Productive Time" width="49.5%" />
-</p>
+<h2 align="center">GITHUB ANALYTICS &amp; ECOSYSTEM METRICS</h2>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MdElattar&theme=transparent&bg_color=0f172a&title_color=38bdf8&text_color=ffffff&icon_color=38bdf8&hide_border=true" alt="Top Languages by Repo" width="49.5%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MdElattar&theme=transparent&bg_color=0f172a&title_color=38bdf8&text_color=ffffff&icon_color=38bdf8&hide_border=true" alt="Most Commit Language" width="49.5%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MdElattar&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=38bdf8&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&stroke=0f172a&border_radius=16&hide_border=true" alt="GitHub Streak" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MdElattar&bg_color=0f172a&color=38bdf8&line=38bdf8&point=ffffff&hide_border=true" alt="Activity Graph" width="100%" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/stats-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/stats-dark.svg" width="410" alt="GitHub stats"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/rhythm-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/rhythm-dark.svg" width="410" alt="Commits by hour of the day"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-repo-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-repo-dark.svg" width="410" alt="Top languages by repo"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-commit-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-commit-dark.svg" width="410" alt="Top languages by commit"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/streak-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/streak-dark.svg" width="824" alt="Contribution streak"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/month-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/month-dark.svg" width="824" alt="Contributions in the last 31 days"></picture>
 </p>
 
 <br/>
 
-<h2 align="center">
-  <span style="color: #38bdf8;">CONTRIBUTION SNAKE ANIMATION</span>
-</h2>
+<h2 align="center">CONTRIBUTION PAC-MAN</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/github-contribution-grid-snake.svg" alt="GitHub Snake Animation" width="100%">
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/pacman-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/pacman-dark.svg" width="824" alt="Pac-Men eating the contribution graph while ghosts chase them"></picture>
 </p>
 
 <br/>
 
-<h2 align="center">
-  <span style="color: #38bdf8;">PROFESSIONAL HIGHLIGHTS & BADGES</span>
-</h2>
+<h2 align="center">PROFESSIONAL HIGHLIGHTS &amp; BADGES</h2>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MdElattar&theme=transparent&bg_color=0f172a&title_color=38bdf8&text_color=ffffff&icon_color=38bdf8&hide_border=true" alt="Profile Details" width="100%" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/details-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/details-dark.svg" width="824" alt="Profile details"></picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full_Stack_Engineer-Expert-3B82F6?style=for-the-badge&logo=codeforces&logoColor=white" alt="Full Stack" />
-  <img src="https://img.shields.io/badge/Clean_Architecture-Obsessed-252F3F?style=for-the-badge&logo=git&logoColor=white" alt="Architecture" />
-  <img src="https://img.shields.io/badge/UI%2FUX-Perfectionist-7AA2F7?style=for-the-badge&logo=react&logoColor=black" alt="UI/UX" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-1-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-1-dark.svg" alt="Full Stack Engineer: Freelance"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-2-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-2-dark.svg" alt="Clean Architecture: Obsessed"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-3-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-3-dark.svg" alt="UI/UX: Perfectionist"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-4-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-4-dark.svg" alt="Digital Egypt Cubs: Scholar"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-5-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-highlight-5-dark.svg" alt="English: C1"></picture>
 </p>
 
 <br/>
 
-<h2 align="center">
-  <span style="color: #38bdf8;">LET'S CONNECT & COLLABORATE</span>
-</h2>
+<h2 align="center">LET'S CONNECT &amp; COLLABORATE</h2>
 
-<!-- 🌟 PROFESSIONAL SEPARATED CONNECT SECTION -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="25">
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mohamed-e-19134a3aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:elattar@mohamedaelattar.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://mohamedaelattar.com">
-    <img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=Google-Chrome&logoColor=38bdf8" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/MdElattar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Water.gif" width="25">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/hand-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/hand-dark.svg" width="34" alt=""></picture>
+  <a href="https://www.linkedin.com/in/mohamed-e-19134a3aa/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-linkedin-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-linkedin-dark.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:elattar@mohamedaelattar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-email-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-email-dark.svg" alt="Email"></picture></a>
+  <a href="https://www.mohamedaelattar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-portfolio-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-portfolio-dark.svg" alt="Portfolio"></picture></a>
+  <a href="https://github.com/MdElattar"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-github-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-github-dark.svg" alt="GitHub"></picture></a>
 </p>
 
-
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Ghost.gif" width="150"/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/ghost-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/ghost-dark.svg" width="110" alt="Floating ghost"></picture>
 </p>
 
 <p align="center">
   <b>"Keep learning. Keep building. Never stop leveling up."</b><br>
-  ⚡ <b>CODE · CREATE · INNOVATE · LEVEL UP</b> ⚡
+  <b>CODE · CREATE · INNOVATE · LEVEL UP</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1e2e,100:3b82f6&height=120&section=footer&stroke=7aa2f7&strokeWidth=1" alt="Footer Banner" width="100%" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/footer-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/footer-dark.svg" width="824" alt=""></picture>
 </p>
 
 <p align="center">
-  👑 <b>THANKS FOR VISITING MY PROFILE</b> 👑<br>
-  💙 <b>HAPPY CODING · ⚔️</b>
+  <b>THANKS FOR VISITING MY PROFILE</b><br>
+  <b>HAPPY CODING</b>
 </p>
+
