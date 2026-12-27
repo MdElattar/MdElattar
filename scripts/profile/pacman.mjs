@@ -63,10 +63,10 @@ export function pacman(theme, { weeks }) {
   weeks.forEach((w, x) => w.forEach((d) => {
     const time = eaten.get(`${x},${d.weekday}`);
     const id = time === undefined ? '' : ` class="c${x}_${d.weekday}"`;
-    cells += `<rect${id} x="${n(left + x * PITCH)}" y="${n(TOP + d.weekday * PITCH)}" width="${CELL}" height="${CELL}" rx="2.5" fill="${theme.ramp[d.count ? Math.max(1, d.level) : 0]}"/>`;
+    cells += `<rect${id} x="${n(left + x * PITCH)}" y="${n(TOP + d.weekday * PITCH)}" width="${CELL}" height="${CELL}" rx="2.5" fill="${theme.cells[d.count ? Math.max(1, d.level) : 0]}"/>`;
     if (time !== undefined) {
       const p = Number(at(time - 0.35));
-      css += `.c${x}_${d.weekday}{animation:c${x}_${d.weekday} ${n(duration)}s linear infinite}@keyframes c${x}_${d.weekday}{0%,${n(p)}%{fill:${theme.ramp[Math.max(1, d.level)]}}${n(Math.min(p + 0.3, 96.5))}%,97%{fill:${theme.ramp[0]}}}`;
+      css += `.c${x}_${d.weekday}{animation:c${x}_${d.weekday} ${n(duration)}s linear infinite}@keyframes c${x}_${d.weekday}{0%,${n(p)}%{fill:${theme.cells[Math.max(1, d.level)]}}${n(Math.min(p + 0.3, 96.5))}%,97%{fill:${theme.cells[0]}}}`;
     }
   }));
 
@@ -84,7 +84,7 @@ export function pacman(theme, { weeks }) {
 
   ghosts.forEach((g, i) => {
     route(`g${i}`, g.path);
-    const fill = theme.ramp[2 + (i % 2)];
+    const fill = [theme.accent.coral, theme.accent.blue, theme.accent.teal, theme.accent.orange][i % 4];
     actors += `<g id="g${i}"><path d="M-6.6 6.8V-.6A6.6 6.6 0 0 1 6.6-.6V6.8L4.4 4.9 2.2 6.8 0 4.9-2.2 6.8-4.4 4.9Z" fill="${fill}" stroke="${theme.surface}" stroke-width="1.6" paint-order="stroke"/>` +
       `<circle cx="-2.4" cy="-1" r="1.7" fill="${theme.surface}"/><circle cx="2.4" cy="-1" r="1.7" fill="${theme.surface}"/></g>`;
   });
@@ -100,7 +100,7 @@ export function pacman(theme, { weeks }) {
       if (turn && turn !== facing) { turns += `${at(s)}%{transform:${turn}}`; facing = turn; }
     });
     css += `#t${i}{animation:t${i} ${n(duration)}s step-end infinite}@keyframes t${i}{${turns}}`;
-    const half = (sweep) => `<path class="${sweep ? 'up' : 'down'}" d="M-8 0A8 8 0 0 ${sweep} 8 0Z" fill="${theme.strong}"/>`;
+    const half = (sweep) => `<path class="${sweep ? 'up' : 'down'}" d="M-8 0A8 8 0 0 ${sweep} 8 0Z" fill="${theme.accent.amber}"/>`;
     actors += `<g id="p${i}"><circle r="9.4" fill="${theme.surface}"/><g id="t${i}">${half(1)}${half(0)}</g></g>`;
   });
   css += '.up{transform:rotate(-32deg);animation:up .3s ease-in-out infinite alternate}.down{transform:rotate(32deg);animation:down .3s ease-in-out infinite alternate}@keyframes up{to{transform:rotate(-3deg)}}@keyframes down{to{transform:rotate(3deg)}}';

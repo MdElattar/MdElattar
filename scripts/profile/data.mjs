@@ -7,7 +7,7 @@ const PROFILE_QUERY = `query($login: String!) {
     followers { totalCount }
     pullRequests { totalCount }
     issues { totalCount }
-    repositoriesContributedTo(contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) { totalCount }
+    repositoriesContributedTo(contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY], includeUserRepositories: true) { totalCount }
     contributionsCollection {
       contributionYears
       contributionCalendar {
@@ -20,7 +20,7 @@ const PROFILE_QUERY = `query($login: String!) {
       totalCount
       nodes {
         name description url isPrivate isArchived isFork stargazerCount pushedAt createdAt
-        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name } } }
+        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } }
         repositoryTopics(first: 10) { nodes { topic { name } } }
         defaultBranchRef { target { ... on Commit {
           history(first: 100) { totalCount nodes { authoredDate author { name } } }
@@ -86,6 +86,7 @@ export async function fetchProfile(login, token) {
         pushedAt: r.pushedAt,
         createdAt: r.createdAt,
         languages: Object.fromEntries(r.languages.edges.map((e) => [e.node.name, e.size])),
+        colors: Object.fromEntries(r.languages.edges.map((e) => [e.node.name, e.node.color])),
         topics: r.repositoryTopics.nodes.map((n) => n.topic.name),
         commitCount: log?.totalCount ?? 0,
         commits: (log?.nodes ?? []).filter((c) => !/\[bot\]/.test(c.author?.name ?? '')).map((c) => c.authoredDate),

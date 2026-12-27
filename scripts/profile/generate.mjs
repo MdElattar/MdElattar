@@ -16,6 +16,7 @@ const data = saved ? JSON.parse(readFileSync(saved, 'utf8')) : await fetchProfil
 
 const days = data.weeks.flat();
 const featured = data.repos.filter((r) => !r.archived && !config.hide.includes(r.name)).slice(0, config.maxProjects);
+const isWide = (repo) => featured.length % 2 === 1 && repo === featured.at(-1);
 const code = data.repos.filter((r) => !config.hide.includes(r.name));
 const number = new Intl.NumberFormat('en-US');
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -29,6 +30,7 @@ for (const repo of code) {
   byRepo[main] = (byRepo[main] ?? 0) + 1;
   byCommit[main] = (byCommit[main] ?? 0) + repo.commitCount;
 }
+const colors = Object.assign({}, ...code.map((r) => r.colors));
 const years = Math.floor((Date.now() - Date.parse(data.createdAt)) / (365.25 * 864e5));
 
 const badges = {
@@ -60,8 +62,8 @@ const files = {
     ['book-marked', 'Contributed to', data.contributedTo],
   ] }),
   rhythm: (t) => cards.rhythm(t, { repos: code, timeZone: config.timeZone }),
-  'languages-repo': (t) => cards.donut(t, { title: 'Top languages by repo', totals: byRepo }),
-  'languages-commit': (t) => cards.donut(t, { title: 'Top languages by commit', totals: byCommit }),
+  'languages-repo': (t) => cards.donut(t, { title: 'Top languages by repo', totals: byRepo, colors }),
+  'languages-commit': (t) => cards.donut(t, { title: 'Top languages by commit', totals: byCommit, colors }),
   streak: (t) => cards.streak(t, { total: data.contributionsAllTime, since: data.createdAt, current: data.currentStreak, longest: data.longestStreak }),
   month: (t) => cards.month(t, { days }),
   details: (t) => cards.details(t, { config, weeks: data.weeks, facts: [
@@ -75,7 +77,7 @@ const files = {
 for (const name of ['rocket', 'brain', 'target', 'zap', 'handshake', 'globe', 'server', 'wrench']) files[`mark-${name}`] = (t) => cards.mark(t, name);
 for (const [name, badge] of Object.entries(badges)) files[`badge-${name}`] = (t) => cards.badge(t, badge);
 stackSlugs.forEach((s, i) => { files[`tile-${s}`] = (t) => cards.tile(t, { slug: s, order: i }); });
-for (const repo of featured) files[`project-${slug(repo.name)}`] = (t) => cards.project(t, { config, repo });
+for (const repo of featured) files[`project-${slug(repo.name)}`] = (t) => cards.project(t, { config, repo, wide: isWide(repo) });
 
 // Render everything first, so a failure leaves the published images untouched.
 const rendered = Object.entries(files).flatMap(([name, draw]) =>
@@ -94,7 +96,7 @@ const fill = (page, marker, lines) => page.replace(
   new RegExp(`(<!-- ${marker}:start -->)[\\s\\S]*?(<!-- ${marker}:end -->)`), (_, open, close) => `${open}\n${lines.join('\n')}\n${close}`);
 
 let updated = fill(readme, 'projects', featured.map((repo) =>
-  `<a href="${repo.url}">${picture(`project-${slug(repo.name)}`, cards.describe(repo, config).title, cards.HALF)}</a>`));
+  `<a href="${repo.url}">${picture(`project-${slug(repo.name)}`, cards.describe(repo, config).title, isWide(repo) ? cards.FULL : cards.HALF)}</a>`));
 for (const [group, links] of Object.entries(config.stack)) {
   updated = fill(updated, `stack-${group}`, Object.entries(links).map(([s, url]) => `<a href="${url}">${picture(`tile-${s}`, icons[s].name, 54)}</a>`));
 }
