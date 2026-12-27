@@ -55,6 +55,16 @@
       "title": "Conceptual E-Commerce",
       "description": "Full store with Stripe payments, live updates, coupons, returns and two-factor sign-in.",
       "stack": ["react", "redux", "express", "mongodb", "stripe", "socketdotio"]
+    },
+    "abraj-andalus": {
+      "title": "Andalus Al Khaleej Towers",
+      "description": "One-page website for a contracting company, in Arabic and English, with right-to-left support and smooth animations.",
+      "stack": ["react", "javascript", "vite", "tailwindcss", "framer"]
+    },
+    "Shop-Style": {
+      "title": "ShopStyle",
+      "description": "Fashion store front end with a cart and wishlist that stay saved in the browser.",
+      "stack": ["react", "redux", "javascript", "vite", "tailwindcss"]
     }
   },
   "stack": {
