@@ -99,10 +99,9 @@
 <p align="center">
 <!-- projects:start -->
 <a href="https://github.com/MdElattar/Khyooot"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-khyooot-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-khyooot-dark.svg" width="410" alt="Khyooot"></picture></a>
-<a href="https://github.com/MdElattar/elattar-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-elattar-portfolio-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-elattar-portfolio-dark.svg" width="410" alt="Developer Portfolio"></picture></a>
 <a href="https://github.com/MdElattar/AHMED-ELATTAR-GENERAL-CONTRACTING"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-ahmed-elattar-general-contracting-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-ahmed-elattar-general-contracting-dark.svg" width="410" alt="Ahmed Alattar Contracting"></picture></a>
 <a href="https://github.com/MdElattar/abraj-andalus"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-abraj-andalus-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-abraj-andalus-dark.svg" width="410" alt="Andalus Al Khaleej Towers"></picture></a>
-<a href="https://github.com/MdElattar/Shop-Style"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-shop-style-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-shop-style-dark.svg" width="824" alt="ShopStyle"></picture></a>
+<a href="https://github.com/MdElattar/Shop-Style"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-shop-style-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/project-shop-style-dark.svg" width="410" alt="ShopStyle"></picture></a>
 <!-- projects:end -->
 </p>
 
