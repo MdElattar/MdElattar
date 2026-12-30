@@ -12,7 +12,7 @@ const [out = 'dist', saved] = process.argv.slice(2);
 
 const token = process.env.GITHUB_TOKEN;
 if (!saved && !token) throw new Error('GITHUB_TOKEN is missing');
-const data = saved ? JSON.parse(readFileSync(saved, 'utf8')) : await fetchProfile(config.login, token);
+const data = saved ? JSON.parse(readFileSync(saved, 'utf8')) : await fetchProfile(config.login, token, config.timeZone);
 
 const days = data.weeks.flat();
 const featured = data.repos.filter((r) => !r.archived && !config.hide.includes(r.name)).slice(0, config.maxProjects);
@@ -56,7 +56,7 @@ const files = {
   hand: (t) => cards.mark(t, 'hand', { size: 34, motion: 'wave' }),
   stats: (t) => cards.stats(t, { items: [
     ['star', 'Total stars', stars],
-    ['git-commit-horizontal', 'Total commits', data.commits],
+    ['git-commit-horizontal', 'Public commits', data.commits],
     ['git-pull-request', 'Total PRs', data.pullRequests],
     ['circle-dot', 'Total issues', data.issues],
     ['book-marked', 'Contributed to', data.contributedTo],

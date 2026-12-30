@@ -2,7 +2,8 @@ name: Profile cards
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    # Every 5 minutes is the shortest interval GitHub allows. It may start a run late when it is busy.
+    - cron: "2-57/5 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
@@ -34,6 +35,14 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q --depth 1 origin output; then
+            mkdir "$RUNNER_TEMP/live"
+            git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/live"
+            if diff -rq "$RUNNER_TEMP/live" "$RUNNER_TEMP/cards"; then
+              echo "Nothing changed on GitHub since the last update."
+              exit 0
+            fi
+          fi
           cd "$RUNNER_TEMP/cards"
           git init -q -b output
           git add .

@@ -15,9 +15,9 @@ const PROFILE_QUERY = `query($login: String!) {
         weeks { contributionDays { date weekday contributionCount contributionLevel } }
       }
     }
+    publicRepositories: repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false,
                  orderBy: { field: PUSHED_AT, direction: DESC }) {
-      totalCount
       nodes {
         name description url isPrivate isArchived isFork stargazerCount pushedAt createdAt
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } }
@@ -54,25 +54,27 @@ async function graphql(token, query, variables) {
   throw lastError;
 }
 
-export async function fetchProfile(login, token) {
+export async function fetchProfile(login, token, timeZone = 'UTC') {
   const { user } = await graphql(token, PROFILE_QUERY, { login });
   if (!user) throw new Error(`User ${login} was not found`);
 
-  const years = user.contributionsCollection.contributionYears;
+  // The owner's own date: a commit after midnight in Cairo already belongs to the new day there, before UTC gets to it.
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const years = [...new Set([Number(today.slice(0, 4)), ...user.contributionsCollection.contributionYears])];
   const yearQuery = `query($login: String!) { user(login: $login) { ${years
     .map((y) => `y${y}: contributionsCollection(from: "${y}-01-01T00:00:00Z", to: "${y}-12-31T23:59:59Z") {
       totalCommitContributions
       contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } }`)
     .join('\n')} } }`;
-  const history = years.length ? (await graphql(token, yearQuery, { login })).user : {};
-  const today = new Date().toISOString().slice(0, 10);
-  const allDays = Object.values(history)
+  const history = (await graphql(token, yearQuery, { login })).user;
+  const known = Object.values(history)
     .flatMap((y) => y.contributionCalendar.weeks.flatMap((w) => w.contributionDays))
     .filter((d) => d.date <= today)
     .map((d) => ({ date: d.date, count: d.contributionCount }))
     .sort((a, b) => a.date.localeCompare(b.date));
+  const allDays = everyDay(known, today);
 
-  const calendar = user.contributionsCollection.contributionCalendar;
+  const weeks = lastYear(allDays, today, user.contributionsCollection.contributionCalendar);
   const repos = user.repositories.nodes
     .filter((r) => !r.isPrivate && !r.isFork)
     .map((r) => {
@@ -100,17 +102,42 @@ export async function fetchProfile(login, token) {
     issues: user.issues.totalCount,
     contributedTo: user.repositoriesContributedTo.totalCount,
     followers: user.followers.totalCount,
-    publicRepos: user.repositories.totalCount,
-    contributionsLastYear: calendar.totalContributions,
+    publicRepos: user.publicRepositories.totalCount,
+    contributionsLastYear: weeks.flat().reduce((sum, d) => sum + d.count, 0),
     contributionsAllTime: Object.values(history).reduce((n, y) => n + y.contributionCalendar.totalContributions, 0),
-    weeks: calendar.weeks.map((w) =>
-      w.contributionDays.map((d) => ({
-        date: d.date, weekday: d.weekday, count: d.contributionCount, level: LEVELS.indexOf(d.contributionLevel),
-      }))),
+    weeks,
     longestStreak: longestStreak(allDays),
     currentStreak: currentStreak(allDays, today),
     repos,
   };
+}
+
+// One entry for each date up to today, so a day that GitHub leaves out still counts as a day without work.
+function everyDay(known, today) {
+  const counts = new Map(known.map((d) => [d.date, d.count])), days = [];
+  for (let t = Date.parse(known[0]?.date ?? today); t <= Date.parse(today); t += 864e5) {
+    const date = new Date(t).toISOString().slice(0, 10);
+    days.push({ date, count: counts.get(date) ?? 0 });
+  }
+  return days;
+}
+
+// 53 weeks from Sunday to today, like the graph on the profile page. Shades come from GitHub where it has them.
+export function lastYear(allDays, today, calendar) {
+  const counts = new Map(allDays.map((d) => [d.date, d.count]));
+  const levels = new Map(calendar.weeks.flatMap((w) => w.contributionDays).map((d) => [d.date, LEVELS.indexOf(d.contributionLevel)]));
+  const end = new Date(`${today}T00:00:00Z`), total = 52 * 7 + end.getUTCDay() + 1;
+  const days = Array.from({ length: total }, (_, i) => {
+    const day = new Date(end.getTime() - (total - 1 - i) * 864e5), date = day.toISOString().slice(0, 10);
+    return { date, weekday: day.getUTCDay(), count: counts.get(date) ?? 0 };
+  });
+  const peak = Math.max(1, ...days.map((d) => d.count));
+  const weeks = [];
+  for (const day of days) {
+    if (day.weekday === 0) weeks.push([]);
+    weeks.at(-1).push({ ...day, level: day.count ? levels.get(day.date) || Math.ceil((day.count / peak) * 4) : 0 });
+  }
+  return weeks;
 }
 
 const EMPTY = { length: 0, start: '', end: '' };
