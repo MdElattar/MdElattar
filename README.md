@@ -1,4 +1,4 @@
-<p align="center">
+...<p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/header-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/header-dark.svg" width="824" alt="Mohamed Elattar. Full-Stack Software Engineer. Building Scalable Web Apps."></picture>
 </p>
 
