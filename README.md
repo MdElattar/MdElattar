@@ -173,6 +173,6 @@
 
 <p align="center">
   <b>THANKS FOR VISITING MY PROFILE</b><br>
-  <b>HAPPY CODINGggggg</b>
+  <b>HAPPY CODING</b>
 </p>
 
