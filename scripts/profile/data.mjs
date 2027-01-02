@@ -1,20 +1,22 @@
 // Reads everything the cards need from GitHub's own API. Public repositories only.
 const ENDPOINT = 'https://api.github.com/graphql';
 
-const PROFILE_QUERY = `query($login: String!) {
+const ACTIVITY_QUERY = `query($login: String!) {
   user(login: $login) {
     createdAt
     followers { totalCount }
+    contributionsCollection {
+      contributionYears
+      contributionCalendar { weeks { contributionDays { date contributionLevel } } }
+    }
+  }
+}`;
+
+const PROFILE_QUERY = `query($login: String!) {
+  user(login: $login) {
     pullRequests { totalCount }
     issues { totalCount }
     repositoriesContributedTo(contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY], includeUserRepositories: true) { totalCount }
-    contributionsCollection {
-      contributionYears
-      contributionCalendar {
-        totalContributions
-        weeks { contributionDays { date weekday contributionCount contributionLevel } }
-      }
-    }
     publicRepositories: repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false,
                  orderBy: { field: PUSHED_AT, direction: DESC }) {
@@ -32,15 +34,15 @@ const PROFILE_QUERY = `query($login: String!) {
 
 const LEVELS = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE'];
 
-async function graphql(token, query, variables) {
+async function graphql(token, query, variables, { attempts = 4, timeout = 30_000 } = {}) {
   let lastError;
-  for (let attempt = 1; attempt <= 4; attempt++) {
+  for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
       const response = await fetch(ENDPOINT, {
         method: 'POST',
         headers: { authorization: `bearer ${token}`, 'content-type': 'application/json', 'user-agent': 'profile-cards' },
         body: JSON.stringify({ query, variables }),
-        signal: AbortSignal.timeout(30_000),
+        signal: AbortSignal.timeout(timeout),
       });
       if (!response.ok) throw new Error(`GitHub API answered ${response.status}`);
       const body = await response.json();
@@ -48,14 +50,15 @@ async function graphql(token, query, variables) {
       return body.data;
     } catch (error) {
       lastError = error;
-      if (attempt < 4) await new Promise((done) => setTimeout(done, attempt * 3000));
+      if (attempt < attempts) await new Promise((done) => setTimeout(done, attempt * 3000));
     }
   }
   throw lastError;
 }
 
-export async function fetchProfile(login, token, timeZone = 'UTC') {
-  const { user } = await graphql(token, PROFILE_QUERY, { login });
+// Followers, contributions and streaks. The live images on Vercel need only these.
+export async function fetchActivity(login, token, timeZone = 'UTC', limits) {
+  const { user } = await graphql(token, ACTIVITY_QUERY, { login }, limits);
   if (!user) throw new Error(`User ${login} was not found`);
 
   // The owner's own date: a commit after midnight in Cairo already belongs to the new day there, before UTC gets to it.
@@ -66,7 +69,7 @@ export async function fetchProfile(login, token, timeZone = 'UTC') {
       totalCommitContributions
       contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } }`)
     .join('\n')} } }`;
-  const history = (await graphql(token, yearQuery, { login })).user;
+  const history = (await graphql(token, yearQuery, { login }, limits)).user;
   const known = Object.values(history)
     .flatMap((y) => y.contributionCalendar.weeks.flatMap((w) => w.contributionDays))
     .filter((d) => d.date <= today)
@@ -75,6 +78,22 @@ export async function fetchProfile(login, token, timeZone = 'UTC') {
   const allDays = everyDay(known, today);
 
   const weeks = lastYear(allDays, today, user.contributionsCollection.contributionCalendar);
+
+  return {
+    createdAt: user.createdAt,
+    followers: user.followers.totalCount,
+    commits: Object.values(history).reduce((n, y) => n + y.totalCommitContributions, 0),
+    contributionsLastYear: weeks.flat().reduce((sum, d) => sum + d.count, 0),
+    contributionsAllTime: Object.values(history).reduce((n, y) => n + y.contributionCalendar.totalContributions, 0),
+    weeks,
+    longestStreak: longestStreak(allDays),
+    currentStreak: currentStreak(allDays, today),
+  };
+}
+
+export async function fetchProfile(login, token, timeZone) {
+  const activity = await fetchActivity(login, token, timeZone);
+  const { user } = await graphql(token, PROFILE_QUERY, { login });
   const repos = user.repositories.nodes
     .filter((r) => !r.isPrivate && !r.isFork)
     .map((r) => {
@@ -96,18 +115,11 @@ export async function fetchProfile(login, token, timeZone = 'UTC') {
     });
 
   return {
-    createdAt: user.createdAt,
-    commits: Object.values(history).reduce((n, y) => n + y.totalCommitContributions, 0),
+    ...activity,
     pullRequests: user.pullRequests.totalCount,
     issues: user.issues.totalCount,
     contributedTo: user.repositoriesContributedTo.totalCount,
-    followers: user.followers.totalCount,
     publicRepos: user.publicRepositories.totalCount,
-    contributionsLastYear: weeks.flat().reduce((sum, d) => sum + d.count, 0),
-    contributionsAllTime: Object.values(history).reduce((n, y) => n + y.contributionCalendar.totalContributions, 0),
-    weeks,
-    longestStreak: longestStreak(allDays),
-    currentStreak: currentStreak(allDays, today),
     repos,
   };
 }

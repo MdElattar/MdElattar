@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": "",
+  "functions": {
+    "api/card.mjs": { "maxDuration": 10, "includeFiles": "{profile.config.json,scripts/profile/*.json}" }
+  },
+  "rewrites": [
+    { "source": "/:name(badge-followers|badge-contributions|streak)-:theme(dark|light).svg", "destination": "/api/card?name=:name&theme=:theme" }
+  ]
+}
