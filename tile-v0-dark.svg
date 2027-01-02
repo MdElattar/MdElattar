@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="v0">
+<title>v0</title>
+<style>text{font-family:P,-apple-system,"Segoe UI",sans-serif}.g{transform:translateX(-60px) skewX(-18deg);animation:g 9s 5.6s ease-in-out infinite}@keyframes g{0%{transform:translateX(-60px) skewX(-18deg)}14%,100%{transform:translateX(90px) skewX(-18deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g"><stop stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".2"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><clipPath id="r"><rect x="1" y="1" width="52" height="52" rx="11"/></clipPath></defs>
+<rect x=".5" y=".5" width="53" height="53" rx="12" fill="#25282d" stroke="#393d44"/>
+<path transform="translate(14 14) scale(1.08)" fill="#d3d7dd" d="M14.066 6.028v2.22h5.729q.075-.001.148.005l-5.853 5.752a2 2 0 0 1-.024-.309V8.247h-2.353v5.45c0 2.322 1.935 4.222 4.258 4.222h5.675v-2.22h-5.675q-.03 0-.059-.003l5.729-5.629q.006.082.006.166v5.465H24v-5.465a4.204 4.204 0 0 0-4.205-4.205zM0 8.245l8.28 9.266c.839.94 2.396.346 2.396-.914V8.245H8.19v5.44l-4.86-5.44Z"/><g clip-path="url(#r)"><rect class="g" width="34" height="54" fill="url(#g)"/></g>
+</svg>

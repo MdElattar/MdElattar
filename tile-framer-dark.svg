@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Motion">
+<title>Motion</title>
+<style>text{font-family:P,-apple-system,"Segoe UI",sans-serif}.g{transform:translateX(-60px) skewX(-18deg);animation:g 9s 1.44s ease-in-out infinite}@keyframes g{0%{transform:translateX(-60px) skewX(-18deg)}14%,100%{transform:translateX(90px) skewX(-18deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g"><stop stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".2"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><clipPath id="r"><rect x="1" y="1" width="52" height="52" rx="11"/></clipPath></defs>
+<rect x=".5" y=".5" width="53" height="53" rx="12" fill="#25282d" stroke="#393d44"/>
+<path transform="translate(14 14) scale(1.08)" fill="#7ea1e3" d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z"/><g clip-path="url(#r)"><rect class="g" width="34" height="54" fill="url(#g)"/></g>
+</svg>

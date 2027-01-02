@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Vercel">
+<title>Vercel</title>
+<style>text{font-family:P,-apple-system,"Segoe UI",sans-serif}.g{transform:translateX(-60px) skewX(-18deg);animation:g 9s 3.52s ease-in-out infinite}@keyframes g{0%{transform:translateX(-60px) skewX(-18deg)}14%,100%{transform:translateX(90px) skewX(-18deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g"><stop stop-color="#8b919c" stop-opacity="0"/><stop offset=".5" stop-color="#8b919c" stop-opacity=".2"/><stop offset="1" stop-color="#8b919c" stop-opacity="0"/></linearGradient><clipPath id="r"><rect x="1" y="1" width="52" height="52" rx="11"/></clipPath></defs>
+<rect x=".5" y=".5" width="53" height="53" rx="12" fill="#f1f2f4" stroke="#d9dce1"/>
+<path transform="translate(14 14) scale(1.08)" fill="#3d424b" d="m12 1.608 12 20.784H0Z"/><g clip-path="url(#r)"><rect class="g" width="34" height="54" fill="url(#g)"/></g>
+</svg>

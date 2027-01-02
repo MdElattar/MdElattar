@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="140" viewBox="0 0 120 140" role="img" aria-label="Floating ghost">
+<title>Floating ghost</title>
+<style>text{font-family:P,-apple-system,"Segoe UI",sans-serif}.f{animation:f 1.9s ease-in-out infinite alternate}.s{transform-origin:60px 134px;animation:s 1.9s ease-in-out infinite alternate}.e{animation:e 6s ease-in-out infinite}.k{transform-origin:60px 62px;animation:k 4.2s step-end infinite}@keyframes f{from{transform:translateY(-5px)}to{transform:translateY(5px)}}@keyframes s{from{transform:scaleX(.7)}to{transform:scaleX(1)}}@keyframes e{0%,30%{transform:translateX(-4px)}45%,80%{transform:translateX(5px)}100%{transform:translateX(-4px)}}@keyframes k{0%{transform:none}95%{transform:scaleY(.12)}98%{transform:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#3d424b"/><stop offset="1" stop-color="#3a70ab"/></linearGradient></defs>
+
+<ellipse class="s" cx="60" cy="134" rx="30" ry="3.5" fill="#bcc1c9" fill-opacity=".6"/><g class="f"><path d="M14 118V62a46 46 0 0 1 92 0v56l-15.3-13-15.4 13L60 105l-15.3 13-15.4-13Z" fill="url(#b)"/><g class="e"><g class="k"><ellipse cx="45" cy="62" rx="7" ry="9" fill="#f1f2f4"/><ellipse cx="77" cy="62" rx="7" ry="9" fill="#f1f2f4"/></g></g></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Cursor">
+<title>Cursor</title>
+<style>text{font-family:P,-apple-system,"Segoe UI",sans-serif}.g{transform:translateX(-60px) skewX(-18deg);animation:g 9s 5.12s ease-in-out infinite}@keyframes g{0%{transform:translateX(-60px) skewX(-18deg)}14%,100%{transform:translateX(90px) skewX(-18deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g"><stop stop-color="#8b919c" stop-opacity="0"/><stop offset=".5" stop-color="#8b919c" stop-opacity=".2"/><stop offset="1" stop-color="#8b919c" stop-opacity="0"/></linearGradient><clipPath id="r"><rect x="1" y="1" width="52" height="52" rx="11"/></clipPath></defs>
+<rect x=".5" y=".5" width="53" height="53" rx="12" fill="#f1f2f4" stroke="#d9dce1"/>
+<path transform="translate(14 14) scale(1.08)" fill="#3d424b" d="M11.503.131 1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23"/><g clip-path="url(#r)"><rect class="g" width="34" height="54" fill="url(#g)"/></g>
+</svg>
