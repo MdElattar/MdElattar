@@ -4,9 +4,9 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/flame-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/flame-dark.svg" width="34" alt=""></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-followers-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-followers-dark.svg" alt="Followers"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://mdelattar-profile-cards.vercel.app/badge-followers-light.svg"><img src="https://mdelattar-profile-cards.vercel.app/badge-followers-dark.svg" alt="Followers"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-stars-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-stars-dark.svg" alt="Stars"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-contributions-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-contributions-dark.svg" alt="Contributions in the past year"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://mdelattar-profile-cards.vercel.app/badge-contributions-light.svg"><img src="https://mdelattar-profile-cards.vercel.app/badge-contributions-dark.svg" alt="Contributions in the past year"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-status-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/badge-status-dark.svg" alt="Status: focusing"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/drop-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/drop-dark.svg" width="34" alt=""></picture>
 </p>
@@ -118,7 +118,7 @@
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/rhythm-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/rhythm-dark.svg" width="410" alt="Commits by hour of the day"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-repo-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-repo-dark.svg" width="410" alt="Top languages by repo"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-commit-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/languages-commit-dark.svg" width="410" alt="Top languages by commit"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/streak-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/streak-dark.svg" width="824" alt="Contribution streak"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://mdelattar-profile-cards.vercel.app/streak-light.svg"><img src="https://mdelattar-profile-cards.vercel.app/streak-dark.svg" width="824" alt="Contribution streak"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdElattar/MdElattar/output/month-light.svg"><img src="https://raw.githubusercontent.com/MdElattar/MdElattar/output/month-dark.svg" width="824" alt="Contributions in the last 31 days"></picture>
 </p>
 
